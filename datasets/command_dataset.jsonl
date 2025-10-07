@@ -1,0 +1,20 @@
+{"instruction":"Spotify'ı aç","output":"open_spotify()"}
+{"instruction":"Spotify'da rock çal","output":"open_spotify('rock')"}
+{"instruction":"League of Legends başlat","output":"launch_lol()"}
+{"instruction":"Steam'i  başlat","output":"launch_steam()"}
+{"instruction":"Bilgisayarı kapat","output":"shutdown_pc()"}
+{"instruction":"İndirilenler klasörünü aç","output":"open_folder('Downloads')"}
+{"instruction":"Program Files klasörünü aç","output":"open_folder('C:\/Program Files')"}
+{"instruction":"Visual Studio Code'u başlat","output":"launch_vscode()"}
+{"instruction":"Goodbye DPI çalıştır","output":"run_cmd('2_any_country_dnsredir.cmd')"}
+{"instruction":"Discord'u aç","output":"launch_discord()"}
+{"instruction":"Youtube'u aç","output":"open_browser('https:\/\/youtube.com')"}
+{"instruction":"Google'u aç","output":"open_browser('https:\/\/google.com')"}
+{"instruction":"Google'da hava durumu arat","output":"search_google('hava durumu')"}
+{"instruction":"Mail kutumu aç","output":"open_browser('https:\/\/mail.google.com')"}
+{"instruction":"Netflix'i başlat","output":"launch_netflix()"}
+{"instruction":"Python klasörünü aç","output":"open_folder('C:\/Python312')"}
+{"instruction":"Belirli bir URL aç: github.com","output":"open_browser('https:\/\/github.com')"}
+{"instruction":"Google'da 'Kingo en iyisi' arat","output":"search_google('Kingo en iyisi')"}
+{"instruction":"Film izlemek istiyorum","output":"launch_netflix()"}
+{"instruction":"Şarkı dinlemek istiyorum","output":"open_spotify()"}
